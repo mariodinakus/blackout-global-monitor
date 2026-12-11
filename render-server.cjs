@@ -21,7 +21,7 @@ const SITE_FILES = new Set([
 const API_HANDLERS = new Set([
   'overview', 'energy', 'news', 'cyber',
   'live', 'world-energy', 'global-grid',
-  'global-catalog', 'grid-history', 'grid-adequacy', 'pulse', 'outages', 'hazards', 'country-mix'
+  'global-catalog', 'grid-history', 'grid-adequacy', 'pulse', 'outages'
 ]);
 
 const TYPES = {
