@@ -20,7 +20,7 @@ jobs:
         run: |
           set -euo pipefail
           node --version
-          for file in app.js live-global.js global-coverage.js planet.js api/*.js; do
+          for file in app.js live-global.js global-coverage.js planet.js hazards.js country-mix.js api/*.js; do
             node --check "$file"
           done
       - name: Unit tests

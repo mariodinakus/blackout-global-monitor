@@ -16,12 +16,12 @@ const HOST = '0.0.0.0';
 const SITE_FILES = new Set([
   '/index.html', '/styles.css', '/app.js', '/live-global.css',
   '/live-global.js', '/global-coverage.css', '/global-coverage.js',
-  '/planet.js', '/pulse-ui.css', '/pulse-ui.js', '/map-ui.css', '/map-ui.js', '/favicon.ico', '/robots.txt'
+  '/planet.js', '/pulse-ui.css','/ui-v3.css','/logo.svg','/favicon.svg','/hazards.js','/country-mix.js','/world-land.js','/command-suite.js','/blackout-theme.css','/blackout-premium.css','/blackout-v2.css','/intelligence.css','/intelligence.js','/focus-ui.css','/focus-ui.js','/coverage.js','/source-health.js','/nerve-center.js','/infrastructure-atlas.js','/blackout-replay.js','/region-pulse.js', '/pulse-ui.js', '/map-ui.css', '/map-ui.js', '/favicon.ico', '/robots.txt'
 ]);
 const API_HANDLERS = new Set([
   'overview', 'energy', 'news', 'cyber',
   'live', 'world-energy', 'global-grid',
-  'global-catalog', 'grid-history', 'grid-adequacy', 'pulse', 'outages'
+  'global-catalog', 'grid-history', 'grid-adequacy', 'pulse', 'outages', 'hazards', 'country-mix'
 ]);
 
 const TYPES = {
@@ -29,6 +29,7 @@ const TYPES = {
   '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
   '.ico': 'image/x-icon',
+  '.svg': 'image/svg+xml',
   '.txt': 'text/plain; charset=utf-8'
 };
 

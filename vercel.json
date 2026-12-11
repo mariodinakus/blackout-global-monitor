@@ -1,6 +1,10 @@
 {
   "version": 2,
   "cleanUrls": true,
+  "functions": {
+    "api/country-mix.js": { "maxDuration": 30 },
+    "api/hazards.js": { "maxDuration": 20 }
+  },
   "headers": [
     {
       "source": "/api/(.*)",
